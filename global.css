@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to romantic pink theme color palette */
+  --background: #f9f5f2; /* Light blush for overall background */
+  --foreground: #4b5563; /* Dark gray for text */
+  --card: #ffffff; /* White for input fields */
+  --card-foreground: #6b7280; /* Muted gray for placeholders */
+  --popover: #fbcfe8; /* Soft pink for popover backgrounds */
+  --popover-foreground: #4b5563; /* Dark gray for popover text */
+  --primary: #fbcfe8; /* Soft pink for primary actions */
+  --primary-foreground: #4b5563; /* Dark gray for primary button text */
+  --secondary: #eab8d1; /* Light rose for secondary elements */
+  --secondary-foreground: #4b5563; /* Dark gray for secondary text */
+  --muted: #f9f5f2; /* Light blush for muted backgrounds */
+  --muted-foreground: #6b7280; /* Muted text color */
+  --accent: #ff6f91; /* Vibrant pink for accents */
+  --accent-foreground: #ffffff; /* White for accent text */
+  --destructive: #ff6f91; /* Pink for error states */
+  --destructive-foreground: #ffffff; /* White for error text */
+  --border: #eab8d1; /* Light rose for borders */
+  --input: #ffffff; /* White for input fields */
+  --ring: rgba(255, 111, 145, 0.5); /* Light pink ring effect */
+  --chart-1: #fbcfe8;
+  --chart-2: #ff6f91;
+  --chart-3: #eab8d1;
+  --chart-4: #f9f5f2;
+  --chart-5: #ffffff;
+  --radius: 0.5rem; /* For rounded corners */
+  --sidebar: #f9f5f2;
+  --sidebar-foreground: #4b5563;
+  --sidebar-primary: #fbcfe8;
+  --sidebar-primary-foreground: #4b5563;
+  --sidebar-accent: #ff6f91;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #eab8d1;
+  --sidebar-ring: rgba(255, 111, 145, 0.5);
+}
+
+.dark {
+  /* Updated dark mode to complement the romantic theme */
+  --background: #2d1b2e; /* Deep romantic purple */
+  --foreground: #f9f5f2; /* Light blush text */
+  --card: #3d2a3e; /* Darker card background */
+  --card-foreground: #f9f5f2; /* Light text on cards */
+  --popover: #3d2a3e;
+  --popover-foreground: #f9f5f2;
+  --primary: #ff6f91; /* Vibrant pink for dark mode */
+  --primary-foreground: #ffffff;
+  --secondary: #4a3a4b;
+  --secondary-foreground: #f9f5f2;
+  --muted: #4a3a4b;
+  --muted-foreground: #b8a9b8;
+  --accent: #fbcfe8; /* Soft pink accent in dark mode */
+  --accent-foreground: #2d1b2e;
+  --destructive: #ff6f91;
+  --destructive-foreground: #ffffff;
+  --border: #4a3a4b;
+  --input: #3d2a3e;
+  --ring: rgba(251, 207, 232, 0.5);
+  --chart-1: #ff6f91;
+  --chart-2: #fbcfe8;
+  --chart-3: #eab8d1;
+  --chart-4: #4a3a4b;
+  --chart-5: #f9f5f2;
+  --sidebar: #2d1b2e;
+  --sidebar-foreground: #f9f5f2;
+  --sidebar-primary: #ff6f91;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #4a3a4b;
+  --sidebar-accent-foreground: #f9f5f2;
+  --sidebar-border: #4a3a4b;
+  --sidebar-ring: rgba(251, 207, 232, 0.5);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

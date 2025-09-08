@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Share the Love - Reply Form</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .font-montserrat {
+        font-family: "Montserrat", sans-serif;
+      }
+      .font-open-sans {
+        font-family: "Open Sans", sans-serif;
+      }
+      .heart-float {
+        animation: heartFloat 3s ease-in-out infinite;
+      }
+      @keyframes heartFloat {
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-10px) rotate(5deg);
+        }
+      }
+      .love-gradient {
+        background: linear-gradient(135deg, #fbcfe8 0%, #ff6f91 100%);
+      }
+    </style>
+  </head>
+  <body class="min-h-full" style="background-color: #f9f5f2">
+    <div class="min-h-screen flex items-center justify-center p-4">
+      <div class="w-full max-w-md">
+        <!-- Header with floating hearts -->
+        <div class="text-center mb-8 relative">
+          <div
+            class="absolute -top-4 -left-4 text-2xl heart-float"
+            style="color: #ff6f91"
+          >
+            💕
+          </div>
+          <div
+            class="absolute -top-2 -right-6 text-xl heart-float"
+            style="animation-delay: 1s; color: #fbcfe8"
+          >
+            💖
+          </div>
+          <div
+            class="absolute top-4 right-2 text-lg heart-float"
+            style="animation-delay: 2s; color: #ff6f91"
+          >
+            💗
+          </div>
+
+          <h1
+            class="font-montserrat font-black text-4xl mb-2"
+            style="color: #4b5563"
+          >
+            Share the Love 💝
+          </h1>
+          <p class="font-open-sans text-lg italic" style="color: #6b7280">
+            "What's on your heart today?"
+          </p>
+        </div>
+
+        <!-- Main Form Card -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-8 border-2"
+          style="border-color: #eab8d1"
+        >
+          <form action="#" method="POST" class="space-y-6">
+            <!-- Email Input -->
+            <div class="relative">
+              <label
+                for="email"
+                class="block font-open-sans font-semibold text-sm mb-2"
+                style="color: #4b5563"
+              >
+                💌 Your Email
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="Enter your email address..."
+                class="w-full px-4 py-3 rounded-lg border-2 font-open-sans focus:outline-none focus:ring-2 transition-all duration-200"
+                style="
+                  border-color: #eab8d1;
+                  background-color: #ffffff;
+                  color: #4b5563;
+                "
+                onfocus="this.style.borderColor='#FF6F91'; this.style.boxShadow='0 0 0 3px rgba(255, 111, 145, 0.1)'"
+                onblur="this.style.borderColor='#EAB8D1'; this.style.boxShadow='none'"
+              />
+            </div>
+
+            <!-- Subject Input -->
+            <div class="relative">
+              <label
+                for="subject"
+                class="block font-open-sans font-semibold text-sm mb-2"
+                style="color: #4b5563"
+              >
+                💕 Subject
+              </label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                required
+                placeholder="What's this message about?"
+                class="w-full px-4 py-3 rounded-lg border-2 font-open-sans focus:outline-none focus:ring-2 transition-all duration-200"
+                style="
+                  border-color: #eab8d1;
+                  background-color: #ffffff;
+                  color: #4b5563;
+                "
+                onfocus="this.style.borderColor='#FF6F91'; this.style.boxShadow='0 0 0 3px rgba(255, 111, 145, 0.1)'"
+                onblur="this.style.borderColor='#EAB8D1'; this.style.boxShadow='none'"
+              />
+            </div>
+
+            <!-- Message Textarea -->
+            <div class="relative">
+              <label
+                for="message"
+                class="block font-open-sans font-semibold text-sm mb-2"
+                style="color: #4b5563"
+              >
+                💖 Your Message
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                placeholder="Share your thoughts, feelings, or anything that's in your heart..."
+                class="w-full px-4 py-3 rounded-lg border-2 font-open-sans focus:outline-none focus:ring-2 transition-all duration-200 resize-none"
+                style="
+                  border-color: #eab8d1;
+                  background-color: #ffffff;
+                  color: #4b5563;
+                "
+                onfocus="this.style.borderColor='#FF6F91'; this.style.boxShadow='0 0 0 3px rgba(255, 111, 145, 0.1)'"
+                onblur="this.style.borderColor='#EAB8D1'; this.style.boxShadow='none'"
+              ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              class="w-full py-4 rounded-lg font-montserrat font-black text-lg transition-all duration-200 transform hover:scale-105 focus:outline-none focus:ring-4"
+              style="
+                background-color: #fbcfe8;
+                color: #4b5563;
+                box-shadow: 0 4px 15px rgba(251, 207, 232, 0.4);
+              "
+              onmouseover="this.style.backgroundColor='#FF6F91'; this.style.color='#FFFFFF'; this.style.boxShadow='0 6px 20px rgba(255, 111, 145, 0.4)'"
+              onmouseout="this.style.backgroundColor='#FBCFE8'; this.style.color='#4B5563'; this.style.boxShadow='0 4px 15px rgba(251, 207, 232, 0.4)'"
+            >
+              Send with Love 💝
+            </button>
+          </form>
+
+          <!-- Footer Message -->
+          <div
+            class="text-center mt-6 pt-4 border-t"
+            style="border-color: #eab8d1"
+          >
+            <p class="font-open-sans text-sm italic" style="color: #6b7280">
+              💕 Spread love with your words! 💕
+            </p>
+          </div>
+        </div>
+
+        <!-- Decorative Hearts -->
+        <div class="text-center mt-6 space-x-2">
+          <span class="text-2xl heart-float" style="color: #ff6f91">💗</span>
+          <span
+            class="text-xl heart-float"
+            style="animation-delay: 0.5s; color: #fbcfe8"
+            >💕</span
+          >
+          <span
+            class="text-2xl heart-float"
+            style="animation-delay: 1s; color: #ff6f91"
+            >💖</span
+          >
+          <span
+            class="text-xl heart-float"
+            style="animation-delay: 1.5s; color: #fbcfe8"
+            >💝</span
+          >
+          <span
+            class="text-2xl heart-float"
+            style="animation-delay: 2s; color: #ff6f91"
+            >💗</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
